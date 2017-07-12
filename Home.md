@@ -7,3 +7,6 @@ Welcome to the yo wiki!
       * https://github.com/vlucas/phpdotenv
    * nikic/fast-route
       * https://packagist.org/packages/nikic/fast-route
+
+## Explain Idempotent (in Chinese)
+   * https://ihower.tw/blog/archives/6483
